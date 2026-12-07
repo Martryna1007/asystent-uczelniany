@@ -2,6 +2,16 @@
 
 Lokalna aplikacja portfolio w Pythonie, która odpowiada po polsku na wybrane pytania o studia, terminy i świadczenia na Uniwersytecie Ekonomicznym w Katowicach. Odpowiedź zawiera cytat z PDF-u, numer strony oraz odnośnik do tej strony.
 
+## Przykładowa odpowiedź
+
+**Pytanie:** Ile semestrów trwa licencjat?
+
+**Odpowiedź:** Studia licencjackie trwają 6 semestrów.
+
+> licencjackie – 6 semestrów
+
+[Regulamin studiów, strona 5](documents/studia.pdf#page=5)
+
 ## Uruchomienie
 
 Wypakuj folder. W PowerShell, w katalogu zawierającym app.py, uruchom:
