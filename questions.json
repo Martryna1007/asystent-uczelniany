@@ -1,0 +1,147 @@
+[
+  {
+    "question": "Kiedy jest przerwa świąteczna?",
+    "expected": [
+      "harmonogram",
+      1
+    ],
+    "expected_answer_fragment": "24.12.2026"
+  },
+  {
+    "question": "W jakich dniach jest zimowa sesja egzaminacyjna?",
+    "expected": [
+      "harmonogram",
+      1
+    ],
+    "expected_answer_fragment": "29.01.2027"
+  },
+  {
+    "question": "Podaj termin letniej sesji egzaminacyjnej.",
+    "expected": [
+      "harmonogram",
+      1
+    ],
+    "expected_answer_fragment": "16.06.2027"
+  },
+  {
+    "question": "Kiedy przypada przerwa wielkanocna?",
+    "expected": [
+      "harmonogram",
+      1
+    ],
+    "expected_answer_fragment": "25.03.2027"
+  },
+  {
+    "question": "W jakich dniach trwają wakacje letnie?",
+    "expected": [
+      "harmonogram",
+      1
+    ],
+    "expected_answer_fragment": "05.07.2027"
+  },
+  {
+    "question": "Ile semestrów trwa licencjat?",
+    "expected": [
+      "studia",
+      5
+    ],
+    "expected_answer_fragment": "6 semestrów"
+  },
+  {
+    "question": "Jak długo trwają studia inżynierskie?",
+    "expected": [
+      "studia",
+      5
+    ],
+    "expected_answer_fragment": "7 semestrów"
+  },
+  {
+    "question": "Ile semestrów trwają studia drugiego stopnia?",
+    "expected": [
+      "studia",
+      5
+    ],
+    "expected_answer_fragment": "3 do 5 semestrów"
+  },
+  {
+    "question": "Gdzie składa się ślubowanie?",
+    "expected": [
+      "studia",
+      4
+    ],
+    "expected_answer_fragment": "systemie teleinformatycznym"
+  },
+  {
+    "question": "Jak często potwierdza się ważność legitymacji?",
+    "expected": [
+      "studia",
+      4
+    ],
+    "expected_answer_fragment": "co semestr"
+  },
+  {
+    "question": "Jaka jest najniższa kwota zapomogi?",
+    "expected": [
+      "stypendia",
+      1
+    ],
+    "expected_answer_fragment": "500 zł"
+  },
+  {
+    "question": "Jaka jest maksymalna kwota zapomogi?",
+    "expected": [
+      "stypendia",
+      1
+    ],
+    "expected_answer_fragment": "5000 zł"
+  },
+  {
+    "question": "Ile wynosi stypendium dla osób z niepełnosprawnościami?",
+    "expected": [
+      "stypendia",
+      1
+    ],
+    "expected_answer_fragment": "1400 zł"
+  },
+  {
+    "question": "Jaki procent studentów dostaje stypendium rektora?",
+    "expected": [
+      "stypendia",
+      1
+    ],
+    "expected_answer_fragment": "4%"
+  },
+  {
+    "question": "Jak oblicza się stypendium socjalne?",
+    "expected": [
+      "stypendia",
+      1
+    ],
+    "expected_answer_fragment": "2099,70 zł"
+  },
+  {
+    "question": "Jaki jest numer telefonu dziekanatu?",
+    "expected": null,
+    "expected_answer_fragment": null
+  },
+  {
+    "question": "O której mam dziś wykład z Pythona?",
+    "expected": null,
+    "expected_answer_fragment": null
+  },
+  {
+    "question": "Ile kosztuje kawa w bufecie?",
+    "expected": null,
+    "expected_answer_fragment": null
+  },
+  {
+    "question": "Jaki jest termin zimowej sesji egzaminacyjnej w 2030 roku?",
+    "expected": null,
+    "expected_answer_fragment": null
+  },
+  {
+    "question": "Jakie hasło ma sieć Wi-Fi w bibliotece?",
+    "expected": null,
+    "expected_answer_fragment": null
+  }
+]

@@ -1,0 +1,258 @@
+[
+  [
+    "harmonogram",
+    [
+      [
+        "wakac",
+        "przerw"
+      ],
+      [
+        "zimow",
+        "swiatecz",
+        "bozonarodzen"
+      ]
+    ],
+    "Wakacje zimowe trwają od 24.12.2026 do 06.01.2027.",
+    "wakacje zimowe: 24\\.12\\.2026\\s*[–-]\\s*06\\.01\\.2027"
+  ],
+  [
+    "harmonogram",
+    [
+      [
+        "sesj"
+      ],
+      [
+        "zimow"
+      ],
+      [
+        "egzamin"
+      ],
+      [
+        "poprawk!"
+      ]
+    ],
+    "Zimowa sesja egzaminacyjna trwa od 29.01.2027 do 11.02.2027.",
+    "zimowa sesja egzaminacyjna: [^ ]+\\s*[–-]\\s*[^ ]+"
+  ],
+  [
+    "harmonogram",
+    [
+      [
+        "sesj"
+      ],
+      [
+        "letni"
+      ],
+      [
+        "egzamin"
+      ],
+      [
+        "poprawk!"
+      ]
+    ],
+    "Letnia sesja egzaminacyjna trwa od 16.06.2027 do 04.07.2027.",
+    "letnia sesja egzaminacyjna: [^ ]+\\s*[–-]\\s*[^ ]+"
+  ],
+  [
+    "harmonogram",
+    [
+      [
+        "wakac",
+        "przerw"
+      ],
+      [
+        "wiosenn",
+        "wielkanoc"
+      ]
+    ],
+    "Wakacje wiosenne trwają od 25.03.2027 do 31.03.2027.",
+    "wakacje wiosenne: [^ ]+\\s*[–-]\\s*[^ ]+"
+  ],
+  [
+    "harmonogram",
+    [
+      [
+        "wakac",
+        "przerw"
+      ],
+      [
+        "letni",
+        "latem"
+      ]
+    ],
+    "Wakacje letnie trwają od 05.07.2027 do 31.08.2027.",
+    "wakacje letnie: [^ ]+\\s*[–-]\\s*[^ ]+"
+  ],
+  [
+    "studia",
+    [
+      [
+        "licencja"
+      ],
+      [
+        "trwa",
+        "dlug",
+        "semestr"
+      ]
+    ],
+    "Studia licencjackie trwają 6 semestrów.",
+    "licencjackie\\s*[–-]\\s*6 semestrów"
+  ],
+  [
+    "studia",
+    [
+      [
+        "inzynier"
+      ],
+      [
+        "trwa",
+        "dlug",
+        "semestr"
+      ]
+    ],
+    "Studia inżynierskie trwają 7 semestrów.",
+    "inżynierskie\\s*[–-]\\s*7 semestrów"
+  ],
+  [
+    "studia",
+    [
+      [
+        "magister",
+        "drug"
+      ],
+      [
+        "trwa",
+        "dlug",
+        "semestr"
+      ]
+    ],
+    "Studia drugiego stopnia trwają od 3 do 5 semestrów.",
+    "studia drugiego stopnia stacjonarne i niestacjonarne\\s*[–-]\\s*3 do 5 semestrów"
+  ],
+  [
+    "studia",
+    [
+      [
+        "slubow"
+      ],
+      [
+        "gdzie",
+        "system",
+        "jak",
+        "online"
+      ],
+      [
+        "termin!",
+        "kiedy!",
+        "dni!"
+      ]
+    ],
+    "Osoba przyjęta na studia składa ślubowanie w systemie teleinformatycznym.",
+    "Złożenie ślubowania przez osobę przyjętą na studia odbywa się w systemie teleinformatycznym\\."
+  ],
+  [
+    "studia",
+    [
+      [
+        "legitymac"
+      ],
+      [
+        "potwierdz",
+        "przedluz",
+        "wazn"
+      ]
+    ],
+    "Ważność legitymacji potwierdza się w dziekanacie co semestr.",
+    "Ważność legitymacji studenckiej jest potwierdzana co semestr w dziekanacie\\."
+  ],
+  [
+    "stypendia",
+    [
+      [
+        "zapomog",
+        "zapomogę"
+      ],
+      [
+        "minim",
+        "najniz",
+        "najmniej"
+      ]
+    ],
+    "Minimalna wysokość zapomogi to 500 zł.",
+    "minimalna wysokość zapomogi\\s*[–-]\\s*500,00 zł"
+  ],
+  [
+    "stypendia",
+    [
+      [
+        "zapomog"
+      ],
+      [
+        "maks",
+        "najwyz",
+        "najwiecej"
+      ]
+    ],
+    "Maksymalna wysokość zapomogi to 5000 zł.",
+    "maksymalna wysokość zapomogi\\s*[–-]\\s*5000,00 zł"
+  ],
+  [
+    "stypendia",
+    [
+      [
+        "stypend"
+      ],
+      [
+        "niepelnosprawn"
+      ],
+      [
+        "ile",
+        "kwot",
+        "wysok",
+        "wynos"
+      ]
+    ],
+    "Stypendium dla osób z niepełnosprawnościami wynosi 1400 zł bez względu na stopień niepełnosprawności.",
+    "Stypendium dla osób niepełnosprawnych bez względu na stopień niepełnosprawności:\\s*[–-]\\s*1400,00 zł"
+  ],
+  [
+    "stypendia",
+    [
+      [
+        "stypend"
+      ],
+      [
+        "rektor"
+      ],
+      [
+        "procent",
+        "odset",
+        "%"
+      ]
+    ],
+    "Stypendium rektora otrzymuje 4% liczby studentów każdego kierunku po zaokrągleniu do liczby całkowitej.",
+    "Stypendium rektora otrzymuje 4% liczby studentów każdego kierunku, zaokrąglonej do liczby całkowitej\\."
+  ],
+  [
+    "stypendia",
+    [
+      [
+        "stypend"
+      ],
+      [
+        "socjal"
+      ],
+      [
+        "oblicz",
+        "wylicz",
+        "wzor",
+        "kalkul"
+      ],
+      [
+        "zwieksz!"
+      ]
+    ],
+    "Od 2099,70 zł odejmij dochód na członka rodziny, dodaj 1300 zł i zaokrąglij do pełnych dziesiątek złotych.",
+    "2099,70 zł minus dochód na jednego członka rodziny studenta, plus 1300,00 zł\\. Wyliczoną kwotę zaokrągla się do pełnych dziesiątek złotych"
+  ]
+]
